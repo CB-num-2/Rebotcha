@@ -6,7 +6,7 @@
  *
  *   <div id="rebotcha-container"></div>
  *   <script type="module">
- *     import { ReBotcha } from 'https://cdn.jsdelivr.net/gh/YOUR_USERNAME/YOUR_REPO@main/rebotcha.js';
+ *     import { ReBotcha } from 'https://cb-num-2.github.io/Rebotcha/rebotcha.js';
  *
  *     const captcha = new ReBotcha('#rebotcha-container', {
  *       siteKey: 'botworld-prod-01',
